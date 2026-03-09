@@ -139,20 +139,20 @@
         <table class="min-w-full divide-y divide-gray-100">
           <thead class="bg-slate-800 text-slate-100">
           <tr>
-            <th class="px-6 py-4 text-left text-sm font-bold tracking-wider">รหัส</th>
+            <th class="px-6 py-4 text-center text-sm font-bold tracking-wider">รหัส</th>
             <th class="px-6 py-4 text-left text-sm font-bold tracking-wider">ชื่อพนักงาน</th>
-            <th class="px-6 py-4 text-left text-sm font-bold tracking-wider">ตำแหน่ง</th>
-            <th class="px-6 py-4 text-left text-sm font-bold tracking-wider text-center">เงินเดือน (฿)</th>
-            <th class="px-6 py-4 text-left text-sm font-bold tracking-wider text-center">วันที่เพิ่ม</th>
+            <th class="px-6 py-4 text-center text-sm font-bold tracking-wider">ตำแหน่ง</th>
+            <th class="px-6 py-4 text-center text-sm font-bold tracking-wider">เงินเดือน (฿)</th>
+            <th class="px-6 py-4 text-center text-sm font-bold tracking-wider">วันที่เพิ่ม</th>
             <th class="px-6 py-4 text-center text-sm font-bold tracking-wider w-48">จัดการ</th>
           </tr>
           </thead>
           <tbody class="bg-white divide-y divide-gray-50 font-sans">
 
           <tr *ngFor="let emp of displayEmployees; let i = index" class="hover:bg-blue-50/50 transition-colors duration-200 group">
-            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400 font-bold">EMP-{{ i + 1 }}</td>
-            <td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-700">{{ emp.name }}</td>
-            <td class="px-6 py-4 whitespace-nowrap text-sm">
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-400 font-bold text-center">EMP-{{ i + 1 }}</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm font-bold text-gray-700 text-left">{{ emp.name }}</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-center">
                 <span class="px-3 py-1 inline-flex text-xs leading-5 font-bold rounded-full border shadow-sm"
                       [ngClass]="{'bg-blue-50 text-blue-700 border-blue-200': emp.position.includes('IT') || emp.position.includes('Developer'),
                                  'bg-purple-50 text-purple-700 border-purple-200': emp.position.includes('HR'),
